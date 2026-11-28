@@ -2,7 +2,7 @@
 
 Engineering leader and architect. I design and build reliable cloud platforms and practical AI automation, and I care most about the judgment behind the code: when a pattern helps, when it hurts, and how to prove a system works.
 
-Building software since 2007 across the US, UK and India. Based in Northern Virginia.
+Building software since 2007.
 
 ### Currently building
 
